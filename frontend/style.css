@@ -1,0 +1,166 @@
+/* ===== Global ===== */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+  padding: 20px;
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111;
+  letter-spacing: 1px;
+}
+
+/* ===== Form ===== */
+form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+input,
+select,
+button {
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #000;
+}
+
+button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #333;
+}
+
+/* ===== Filters ===== */
+#filterCategory,
+#filterStatus {
+  padding: 6px 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  border-radius: 4px;
+}
+
+#filterCategory:focus,
+#filterStatus:focus {
+  border-color: #000;
+}
+
+div[style*="Filter"] {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+/* ===== Table ===== */
+table {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
+}
+
+thead {
+  background-color: #000;
+  color: #fff;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+
+
+/* ===== Status Dropdown ===== */
+.status-select {
+  padding: 5px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  border-radius: 4px;
+}
+
+/* ===== Action Buttons ===== */
+.action-btn {
+  padding: 5px 10px;
+  font-size: 13px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.edit-btn {
+  background-color: #fff;
+  border: 1px solid #000;
+  color: #000;
+}
+
+.edit-btn:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+.delete-btn {
+  background-color: #fff;
+  border: 1px solid #444;
+  color: #444;
+}
+
+.delete-btn:hover {
+  background-color: #444;
+  color: #fff;
+}
+
+/* ===== Bought Row ===== */
+tr.bought {
+  background-color: #f0f0f0;
+  color: #666;
+  text-decoration: line-through;
+}
+
+/* ===== Quantity Input ===== */
+.edit-quantity {
+  width: 60px;
+  padding: 4px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
